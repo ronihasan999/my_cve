@@ -1,7 +1,7 @@
 # Exploit Title: Code-Projects Concert Hall V1.0 - Ticket Forgery via Unauthenticated PDF Generator
 
 # Date: 17-12-2026
-# Exploit Author: Krishna Kushwah
+# Exploit Author: Roni Hasan
 # Vendor Homepage: https://code-projects.org/
 # Software Link: https://code-projects.org/concert-hall-in-php-css-javascript-and-mysql-free-download/
 # Version: 1.0
